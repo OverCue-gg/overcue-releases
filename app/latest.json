@@ -1,15 +1,15 @@
 {
-  "version": "2.2.73",
-  "notes": "# OverCue Desktop 2.2.73 for Mac\n\n- **Delete stems from USB** removes the stems of all selected tracks in one step. If the USB holds stems that players can't use, for example ones written by another tool, the message now lists every such track, so you can select them all and delete them together.\n- If an interrupted **Normalize volume** can't be finished, the message now says which step failed and which file on the USB it was working on.\n- Drag the edge of the sidebar to make it wider or narrower, or focus the edge and use the arrow keys. OverCue remembers the width; double-click the edge to reset it. Hover over a playlist to see its full name.\n- Zoom the whole window with **\u2318 +** and **\u2318 \u2212**; **\u2318 0** resets it.\n",
-  "pub_date": "2026-11-24T20:52:09.333972+00:00",
+  "version": "2.2.75",
+  "notes": "# OverCue Desktop 2.2.75\n\n- Live Stems now supports rekordbox Device Library tracks on CDJ-3000 SD cards, including tracks loaded from another linked player.\n",
+  "pub_date": "2026-11-29T16:52:36.104595+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckJnOFRUY1Bxc1RwTmo1RGh6SklRL2ZYVmErdDVNVTlGN2ZWbkZ6NCttVEpBeEV0TWFyaldGdXUyWVNUNmZ2aUtLZFRGbFBVam16L012SVJsTzB2OXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTUzMzQzCWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKYXU3RUNuam83N3FKWjBSS09NWCs0RmNoeVhGMDdEUFkzeVVOTnRYdnd3VnB5Q0puZnFPNW4rMnV4Z3cyRFk4QU5uSlozUXJraVBJRFM4V2tBbitJRHc9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.73/OverCue_2.2.73_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckwzdVppYkxiYlUyL3NsSng1L3lwTmE2cnFxUjVKZGNTMXVCbkVkcS9SVTcvN0pJemJsY0w0YVVuZjVpeXpRMkZ1ZjcydE5RcWN6VHFuKzF6bTJVckFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwOTg4CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKWkJpc0UxOTlSSGZjU1V1K3pJYkFNRXZEWmhpQ042SlpXazFUMnladHZTdFZGK01GbDhtMHV4Z3JLOUJ4QlFHbndLTS8vcm9DTlVxdU9FN2dwaVdqQ0E9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.75/OverCue_2.2.75_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwcktwYUFGT3grMTdLbWljTnR4WTROSXVzZEpiQVJoWTNFZGI1YXdMWnc0dUUvMm1iaGVVbWRNcHJLc01rMk4rZWdOcmRnV0ZmMmhGaDdiWjVLcjNJQ3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTUzNTI4CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKUTcxcTkrN1QyWnJENUlCUHN0V0NXK2hBZDZySC9nOEp0QWZpOFduVXR4NE5KQVFMTkNsOG83ZlM5ekQxY3gwOGY2RkRUSEFNZ0dlTkRGbzdra1pWRFE9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.73/OverCue_2.2.73_x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckY2eE9vbXF6T25xbW5ZTXU0WWRhZWNZYkI4aVViSjJyZ3J6MTFuV1gwMzRsK3llUFZueENmMll0aHFVSzVsV2NiZWtndzRJUGpMQVprc2hjVlZMWUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxMTU0CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKNHhoOHNZS0FuTTlvYnF0SDRMWkgzMy94YnZkd1BqTVNoNzBkVUN1c29Xa2EvV2M0Wi8xdW5IY0piSlFUSENzeWxnbE5xWm0zVnlCWUhZQWFVM3lSQWc9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.75/OverCue_2.2.75_x86_64.app.tar.gz"
     }
   }
 }

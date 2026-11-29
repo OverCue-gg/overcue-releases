@@ -4,27 +4,11 @@
     "sha256": "ec68d6828e3782697d3af33f586aaa68ea74630c1967f4097ac1dc806c96181c",
     "firmware": "1.1.0"
   },
-  "version": "2.2.74",
-  "published": "2026-11-24T21:30:01Z",
-  "notes": "# OverCue Desktop 2.2.74 for Windows\n\n- **Delete stems from USB** removes the stems of all selected tracks in one step. If the USB holds stems that players can't use, for example ones written by another tool, the message now lists every such track, so you can select them all and delete them together.\n- If an interrupted **Normalize volume** can't be finished, the message now says which step failed and which file on the USB it was working on.\n- Drag the edge of the sidebar to make it wider or narrower, or focus the edge and use the arrow keys. OverCue remembers the width; double-click the edge to reset it. Hover over a playlist to see its full name.\n- Zoom the whole window with **Ctrl +** and **Ctrl \u2212**; **Ctrl 0** resets it.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.74",
+  "version": "2.2.75",
+  "published": "2026-11-29T17:25:13Z",
+  "notes": "# OverCue Desktop 2.2.75\n\n- Live Stems now supports rekordbox Device Library tracks on CDJ-3000 SD cards, including tracks loaded from another linked player.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.75",
   "artifacts": [
-    {
-      "platform": "macos",
-      "label": "macOS Apple silicon",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.73/OverCue_2.2.73_aarch64.dmg",
-      "sha256": "6266be355280cd73359e4f053f089893473a316a25453a0bb0e1bc8aa3e0fc28",
-      "version": "2.2.73",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.73"
-    },
-    {
-      "platform": "macos",
-      "label": "macOS Intel",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.73/OverCue_2.2.73_x86_64.dmg",
-      "sha256": "cd844028f74beee41c633a3d352c3c54cb4bcc73142fcdaab0c8a4afd5ba6911",
-      "version": "2.2.73",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.73"
-    },
     {
       "platform": "windows",
       "label": "Windows installer x64",
@@ -32,6 +16,22 @@
       "sha256": "4102b2bf94568d52af33348a01bfa6b4bd098b640f56deb55ce250af7c4d6f3f",
       "version": "2.2.74",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.74"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Apple silicon",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.75/OverCue_2.2.75_aarch64.dmg",
+      "sha256": "4cb88a17edb5acfe6930ed62a6414d61ca3cc92e88897dab9496a2d6fa743a5f",
+      "version": "2.2.75",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.75"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Intel",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.75/OverCue_2.2.75_x86_64.dmg",
+      "sha256": "45b08d4857443c46694a92131a74a40da2d759054a44d49b90475be4e1bcdc1a",
+      "version": "2.2.75",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.75"
     }
   ]
 }
