@@ -4,19 +4,11 @@
     "sha256": "ec68d6828e3782697d3af33f586aaa68ea74630c1967f4097ac1dc806c96181c",
     "firmware": "1.1.0"
   },
-  "version": "2.2.75",
-  "published": "2026-11-29T17:25:13Z",
-  "notes": "# OverCue Desktop 2.2.75\n\n- Live Stems now supports rekordbox Device Library tracks on CDJ-3000 SD cards, including tracks loaded from another linked player.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.75",
+  "version": "2.2.76",
+  "published": "2026-11-29T17:34:27Z",
+  "notes": "# OverCue Desktop 2.2.76\n\n- Live Stems now supports rekordbox Device Library tracks on CDJ-3000 SD cards, including tracks loaded from another linked player.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.76",
   "artifacts": [
-    {
-      "platform": "windows",
-      "label": "Windows installer x64",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.74/OverCue_2.2.74_x64-setup.exe",
-      "sha256": "4102b2bf94568d52af33348a01bfa6b4bd098b640f56deb55ce250af7c4d6f3f",
-      "version": "2.2.74",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.74"
-    },
     {
       "platform": "macos",
       "label": "macOS Apple silicon",
@@ -32,6 +24,14 @@
       "sha256": "45b08d4857443c46694a92131a74a40da2d759054a44d49b90475be4e1bcdc1a",
       "version": "2.2.75",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.75"
+    },
+    {
+      "platform": "windows",
+      "label": "Windows installer x64",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.76/OverCue_2.2.76_x64-setup.exe",
+      "sha256": "8f65579736512a072fb4de5105e212ca075a6fa0210b291ac88ae46e16623a07",
+      "version": "2.2.76",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.76"
     }
   ]
 }
