@@ -4,27 +4,11 @@
     "sha256": "c708d2990088bfbe514be25a975eff5216f384e4978ba233c49df1d12c9582ac",
     "firmware": "2.0.0"
   },
-  "version": "2.2.76",
-  "published": "2026-11-29T17:34:27Z",
-  "notes": "# OverCue Desktop 2.2.76\n\n- Live Stems now supports rekordbox Device Library tracks on CDJ-3000 SD cards, including tracks loaded from another linked player.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.76",
+  "version": "2.2.77",
+  "published": "2026-11-30T19:24:43Z",
+  "notes": "# OverCue Desktop 2.2.77\n\n- CDJ-2000-family WAV and FLAC preparation now writes vocals, drums, harmonics and full mix instead of seven audio files. Use matching updated player mods for this format.\n- Fixed older CDJ-2000 stem metadata blocking preparation, regeneration and deletion of other tracks on the USB.\n- Repack existing stems can now convert verified seven-file banks to the smaller format without separating the track again, even when the WAV or FLAC format is already correct.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.77",
   "artifacts": [
-    {
-      "platform": "macos",
-      "label": "macOS Apple silicon",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.75/OverCue_2.2.75_aarch64.dmg",
-      "sha256": "4cb88a17edb5acfe6930ed62a6414d61ca3cc92e88897dab9496a2d6fa743a5f",
-      "version": "2.2.75",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.75"
-    },
-    {
-      "platform": "macos",
-      "label": "macOS Intel",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.75/OverCue_2.2.75_x86_64.dmg",
-      "sha256": "45b08d4857443c46694a92131a74a40da2d759054a44d49b90475be4e1bcdc1a",
-      "version": "2.2.75",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.75"
-    },
     {
       "platform": "windows",
       "label": "Windows installer x64",
@@ -32,6 +16,22 @@
       "sha256": "8f65579736512a072fb4de5105e212ca075a6fa0210b291ac88ae46e16623a07",
       "version": "2.2.76",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.76"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Apple silicon",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.77/OverCue_2.2.77_aarch64.dmg",
+      "sha256": "faea683a9f45674a858f291665c4b5b7e06d611253e5fcf9b0a53fec2d74d7f6",
+      "version": "2.2.77",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.77"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Intel",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.77/OverCue_2.2.77_x86_64.dmg",
+      "sha256": "a22510e58080fd8f56831940ece348ca27ef2495b1e9380e2132029f7820074c",
+      "version": "2.2.77",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.77"
     }
   ]
 }
