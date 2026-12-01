@@ -4,19 +4,11 @@
     "sha256": "c708d2990088bfbe514be25a975eff5216f384e4978ba233c49df1d12c9582ac",
     "firmware": "2.0.0"
   },
-  "version": "2.2.79",
-  "published": "2026-12-01T22:42:09Z",
-  "notes": "# OverCue Desktop 2.2.79\n\n- Improved Live Stems reliability when several linked players request tracks at once, and prevented connection retries from restoring an older network selection.\n- Reduced repeated network-interface queries on Mac while Live Stems is running.\n- Quality preparation now retries a track once in a fresh helper after a specific Mac GPU error, preserving completed tracks and stopping clearly if the retry also fails.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.79",
+  "version": "2.2.80",
+  "published": "2026-12-01T22:52:37Z",
+  "notes": "# OverCue Desktop 2.2.80\n\n- Improved Live Stems reliability when several linked players request tracks at once.\n- Prevented connection retries from restoring an older network selection.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.80",
   "artifacts": [
-    {
-      "platform": "windows",
-      "label": "Windows installer x64",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.78/OverCue_2.2.78_x64-setup.exe",
-      "sha256": "35b84576abb7628eeef1773944de3f1ee2399e571ea6a6e2b34e43437eb45585",
-      "version": "2.2.78",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.78"
-    },
     {
       "platform": "macos",
       "label": "macOS Apple silicon",
@@ -32,6 +24,14 @@
       "sha256": "961775e1050141acf5f7ed99b2c33584abbe637db4b56a9823ff71adfd92010c",
       "version": "2.2.79",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.79"
+    },
+    {
+      "platform": "windows",
+      "label": "Windows installer x64",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.80/OverCue_2.2.80_x64-setup.exe",
+      "sha256": "a27f322eabff582193f76c7726a7ea2bbf75b5df6d2d59f113d4745cc7dc1709",
+      "version": "2.2.80",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.80"
     }
   ]
 }
