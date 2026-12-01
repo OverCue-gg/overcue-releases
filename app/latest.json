@@ -1,15 +1,15 @@
 {
-  "version": "2.2.77",
-  "notes": "# OverCue Desktop 2.2.77\n\n- CDJ-2000-family WAV and FLAC preparation now writes vocals, drums, harmonics and full mix instead of seven audio files. Use matching updated player mods for this format.\n- Fixed older CDJ-2000 stem metadata blocking preparation, regeneration and deletion of other tracks on the USB.\n- Repack existing stems can now convert verified seven-file banks to the smaller format without separating the track again, even when the WAV or FLAC format is already correct.\n",
-  "pub_date": "2026-11-30T19:04:51.063032+00:00",
+  "version": "2.2.79",
+  "notes": "# OverCue Desktop 2.2.79\n\n- Improved Live Stems reliability when several linked players request tracks at once, and prevented connection retries from restoring an older network selection.\n- Reduced repeated network-interface queries on Mac while Live Stems is running.\n- Quality preparation now retries a track once in a fresh helper after a specific Mac GPU error, preserving completed tracks and stopping clearly if the retry also fails.\n",
+  "pub_date": "2026-12-01T22:20:07.485115+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckg2c3o0SmVxMDlBTDg2Z1UvVjdWajQ0QzBNbXRoNlErOCtwM2xDaUpqY29rdTlZakxTWlRaV2xBQ05vcVlqOWlsYlpYc0g2WjVTK3o5SlJKbFZHRHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY1MzE3CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKVHBQZGxZYlNqeHppbzdkRUt3RGg4RGJmSFBmWUdybEJrSk5VUnFNTlRjL2UyN0FaZGg4MnVzdDUxb2JLTlBUa1BEa0QzMk9nZ0VtSGRxVnRJeWtqQXc9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.77/OverCue_2.2.77_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckpMd1c0RDI1WThuVVZqaTk2RnRvd0liaTFGdUVFdFVMSnpadXZRMUxXL3VoR1BQVE13NDhmRHFaSlVDQWdJaGtLdnNUdk1ZQ2x1ZW1lSDh2aWE0VHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYzNDMwCWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKLzRZVXk1Y0VieFNPQTJpSEFZL21YbmRRN0o5TitudXpNQ0ZpaGxoR0xka29DQ2lSdjl6Vlo4bjVnbzlBVWtzVGtFZG5rSmIxNWVYZWVaeUNadi84Qmc9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.79/OverCue_2.2.79_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckk4ZWRUcWxRVG1lUnJ4bWFsYm1NSnZhYWt2SXVZQWpyd2d0OE56WXh6TmtyampLckgzM3pPVTRJcnZUOHp5SUMrYms4eDAveEtCdVhjVzkrcnNUQkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY1NDg5CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKTER4N05TSTZONjYveHR3MWE4UVhmZWxaU2ZyVU5jNURKaTRiWnRNUjdQdFdONVhjS2VibFBLaWdjQmkxL0FuWjVpczg1bkFCcVhLS0srblVieUJ2RFE9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.77/OverCue_2.2.77_x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwcktVWjUzZTB3eHdjZDdXYXpCbURHdU5wYVJvS2dxQVAvYlhhc3ZmbmpPczFjQTlSSnpicllualNIUDF1ZmFyNE9kZ2lSckc1S1R3aHVMcVR6aEhKV3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYzNjA2CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKOUhmYVVtUjVYL2ZXN2lTeDM4aTdXSWhTMk5CdmFsZE42R1JpNnBpdUh6dUE5YzB5RkV6L3A1THRBR3h0aFg3UVBSNXV2MWhLY2FPRTlDakY4Z3ZlQ1E9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.79/OverCue_2.2.79_x86_64.app.tar.gz"
     }
   }
 }
