@@ -1,15 +1,15 @@
 {
-  "version": "2.2.79",
-  "notes": "# OverCue Desktop 2.2.79\n\n- Improved Live Stems reliability when several linked players request tracks at once, and prevented connection retries from restoring an older network selection.\n- Reduced repeated network-interface queries on Mac while Live Stems is running.\n- Quality preparation now retries a track once in a fresh helper after a specific Mac GPU error, preserving completed tracks and stopping clearly if the retry also fails.\n",
-  "pub_date": "2026-12-01T22:20:07.485115+00:00",
+  "version": "2.2.81",
+  "notes": "# OverCue Desktop 2.2.81\n\n- Improved Live Stems recovery when a network adapter becomes unavailable or changes.\n- Fixed connection races that could send traffic through the wrong interface or drop replies after reconnecting.\n- Fixed cases where a stalled Live Stems helper could remain running after quitting OverCue and interfere when the app was reopened.\n",
+  "pub_date": "2026-12-02T22:47:52.973474+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckpMd1c0RDI1WThuVVZqaTk2RnRvd0liaTFGdUVFdFVMSnpadXZRMUxXL3VoR1BQVE13NDhmRHFaSlVDQWdJaGtLdnNUdk1ZQ2x1ZW1lSDh2aWE0VHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYzNDMwCWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKLzRZVXk1Y0VieFNPQTJpSEFZL21YbmRRN0o5TitudXpNQ0ZpaGxoR0xka29DQ2lSdjl6Vlo4bjVnbzlBVWtzVGtFZG5rSmIxNWVYZWVaeUNadi84Qmc9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.79/OverCue_2.2.79_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwcklvODhuaHkrdURmbmh1bTl3VXVkbElwNHV4MWhhOGxjZVZKOWdENTYrdjU2SUtFdlc3NGFTRSt5bzgvQ0pkM1JMOHZmQUxsVjVLckE2UHAxZDliQ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUxNTE4CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKZlBqTUIxUFdiQTVWVkVoNnZIUXZKZHRMUlNVRDEwRnJsM0VwK2dIUi83MjFQdHJVczJQbnNwKyszeU93MWxROXR3UEhyaUMyZkZSbGNzMEUrcG5yQ1E9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.81/OverCue_2.2.81_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwcktVWjUzZTB3eHdjZDdXYXpCbURHdU5wYVJvS2dxQVAvYlhhc3ZmbmpPczFjQTlSSnpicllualNIUDF1ZmFyNE9kZ2lSckc1S1R3aHVMcVR6aEhKV3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYzNjA2CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKOUhmYVVtUjVYL2ZXN2lTeDM4aTdXSWhTMk5CdmFsZE42R1JpNnBpdUh6dUE5YzB5RkV6L3A1THRBR3h0aFg3UVBSNXV2MWhLY2FPRTlDakY4Z3ZlQ1E9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.79/OverCue_2.2.79_x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwck5MbjVyc2pueDZzYWNHd2pkclJpQWFsNG5UUnZGWDdMM1BoSjJUWUdOWEhNSjI0eHJ6aGxnUGROaW16MEE1L2E1UERJZUZnWmt6WjJIWHNOcUJsendJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUxNjcxCWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKZGFmK3YwTWg3RFhmVmtjT2h3Q25RTkJXWEZtQzRpTUtpQlZtWitSNTUxRks3OUZUU2lIcEJxbXNjUElvNTZsRzBmNGFvOVVLR1FnU2FMS3FzT0JvQXc9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.81/OverCue_2.2.81_x86_64.app.tar.gz"
     }
   }
 }

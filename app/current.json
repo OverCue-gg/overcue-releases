@@ -4,27 +4,11 @@
     "sha256": "c708d2990088bfbe514be25a975eff5216f384e4978ba233c49df1d12c9582ac",
     "firmware": "2.0.0"
   },
-  "version": "2.2.80",
-  "published": "2026-12-01T22:52:37Z",
-  "notes": "# OverCue Desktop 2.2.80\n\n- Improved Live Stems reliability when several linked players request tracks at once.\n- Prevented connection retries from restoring an older network selection.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.80",
+  "version": "2.2.81",
+  "published": "2026-12-02T23:07:46Z",
+  "notes": "# OverCue Desktop 2.2.81\n\n- Improved Live Stems recovery when a network adapter becomes unavailable or changes.\n- Fixed connection races that could send traffic through the wrong interface or drop replies after reconnecting.\n- Fixed cases where a stalled Live Stems helper could remain running after quitting OverCue and interfere when the app was reopened.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.81",
   "artifacts": [
-    {
-      "platform": "macos",
-      "label": "macOS Apple silicon",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.79/OverCue_2.2.79_aarch64.dmg",
-      "sha256": "7d9eef9807ba9b23532e3eec1848a3095918d03018debddd261cbab054fac1b1",
-      "version": "2.2.79",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.79"
-    },
-    {
-      "platform": "macos",
-      "label": "macOS Intel",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.79/OverCue_2.2.79_x86_64.dmg",
-      "sha256": "961775e1050141acf5f7ed99b2c33584abbe637db4b56a9823ff71adfd92010c",
-      "version": "2.2.79",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.79"
-    },
     {
       "platform": "windows",
       "label": "Windows installer x64",
@@ -32,6 +16,22 @@
       "sha256": "a27f322eabff582193f76c7726a7ea2bbf75b5df6d2d59f113d4745cc7dc1709",
       "version": "2.2.80",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.80"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Apple silicon",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.81/OverCue_2.2.81_aarch64.dmg",
+      "sha256": "e230c0ca0076cc9f4acc1da02c42477f2d9862bc7915377d6dd270edc5fa8744",
+      "version": "2.2.81",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.81"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Intel",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.81/OverCue_2.2.81_x86_64.dmg",
+      "sha256": "7b8b36953d4d4710ccd7ae0b3187dfc3696550551c6963ee3e34d69078f0353a",
+      "version": "2.2.81",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.81"
     }
   ]
 }
