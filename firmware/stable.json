@@ -1,22 +1,22 @@
 {
-  "version": "fw-v2.0.0",
+  "version": "fw-v2.1.0",
   "channel": "stable",
-  "published": "2026-11-29T18:31:04Z",
+  "published": "2026-12-04T20:09:26Z",
   "minAppVersion": "2.2.0",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/fw-v2.0.0",
-  "notes": "# OverCue firmware 2.0.0\n\nThis release comes out of a week of festival-style Pro DJ Link testing: several players sharing one USB or SD card under heavy load for hours at a time.\n\n- Fix stems going silent on a player that plays a track from another player's USB or SD card. The track kept playing with no sound until it was loaded again. This is also the silence some DJs saw after pressing USB STOP.\n- Fix the screen and buttons freezing for several seconds when several linked players ask one player for its library at the same moment.\n- Keep the player that shares its USB or SD card as fast at the end of a long set as at the start. Before, linked players' loads from it got slower the longer it ran.\n- Fix a crash under heavy Pro DJ Link load on the player that shares its media, after which that player restarted without the mods.\n- Load tracks as quickly as stock firmware on a player that reads another player's media. Before, a load could be silent for one to several seconds when tracks were loaded in quick succession.\n- Keep beat timing sent over Pro DJ Link to lighting and visual software on time while a track is loading.\n- Fix the player crashing when the hot cue color editor was opened before any track list had been shown since the player started.\n- Fix precision tempo not holding a whole BPM (.00) on a track that was loaded straight into play, including a track loaded from another player or from rekordbox.\n- Fix the hot cue color editor, BPM editing, grid saving, playlist reorder and track annotations on media that keep the rekordbox library in the hidden `.PIONEER` folder, such as Mac-formatted drives. They showed \"USB host needs OverCue\" even when the host player had OverCue installed.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/fw-v2.1.0",
+  "notes": "# OverCue firmware 2.1.0\n\n- See which other playlists a track is in. In BROWSE, open INFO on a track and press PLAYLISTS, beside LOAD. Choose a playlist to jump straight to it with the track selected. It works from a playlist, from TRACK and the other track lists, from HISTORY and from TAG LIST, which switches to BROWSE. Browsing another player's USB or SD card over Pro DJ Link needs this update on that player too.\n- Add AUTO ANALYZE STEMS to UTILITY, SYSTEM. When it is on, the player asks for stems once for each loaded track that has none, as one press of ANALYZE STEMS on the STEMS tab would. It is off by default.\n- In PC mode, when DJ software controls the player, the player now shows on Pro DJ Link like one playing a USB track. Lighting and visual software receive its play state, tempo, beats, track title and artist, artwork and waveforms. The OverCue features step aside while PC mode is on.\n- Show an edited hot cue color on every player that has the track loaded, not only on the player that edited it.\n- Fix a held, flashing hot cue pad briefly showing its old color after a color edit.\n- Fix hot cue reordering and color saves failing with \"Could not confirm the save\" on tracks that have rekordbox hot cues beyond H (I to P). Those hot cues are kept unchanged.\n- Move the phase meter through pre-roll, before a track's first beat, for the player's own track and for the master's.\n- Fix the time display blinking when a hot cue was pressed with Smart Cue on.\n- The key column in LOAD PREVIOUS TRACK now follows the Classic or Alphanumeric key notation setting.\n- Keep mixer stem EQ on across track loads and Pro DJ Link reconnections, including after tracks without stems.\n- Fix an inserted exFAT USB drive not showing on some players after the player's software restarted, until the drive was taken out and put back in.\n",
   "artifacts": [
     {
       "product": "CDJ-3000",
       "family": "RK3399 + R8A7796",
       "kind": "install",
       "mode": "persistent",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.0.0/OverCue-fw-v2.0.0-install.UPD",
-      "sha256": "b2c960484c777e35d5d82eadd9e3732b409b4d94572b918d11e05f061ea082d8",
-      "bytes": 10584079,
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.0/OverCue-fw-v2.1.0-install.UPD",
+      "sha256": "d1d7e0914d995e3a9c63691ce270a6643f1fafa9b7948184499f255fca9825de",
+      "bytes": 10838031,
       "archive": {
-        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.0.0/OverCue-fw-v2.0.0-install.zip",
-        "sha256": "c75da20a600b7c62644dea2226dc681e608044249bce3928f28e7937ded6030f",
+        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.0/OverCue-fw-v2.1.0-install.zip",
+        "sha256": "034ec6ee05c2342abaec7d9615d8282569727aa7a208c82d4286f46c02c0e51b",
         "entry": "CDJ3Kv000.UPD"
       }
     },
@@ -25,12 +25,12 @@
       "family": "RK3399 + R8A7796",
       "kind": "uninstall",
       "mode": "persistent",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.0.0/OverCue-fw-v2.0.0-uninstall.UPD",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.0/OverCue-fw-v2.1.0-uninstall.UPD",
       "sha256": "4d33e38230c9eaa05e9834edb2295a9a4f0abade7a83a55fa8103222f5243258",
       "bytes": 9367567,
       "archive": {
-        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.0.0/OverCue-fw-v2.0.0-uninstall.zip",
-        "sha256": "66835e731f83147db93dc84396f5f8a5891b4973cb8261e8315e302d787d62d8",
+        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.0/OverCue-fw-v2.1.0-uninstall.zip",
+        "sha256": "7ae106e6e7fad3435b2630a582fd3be9f25d1fed04a574d05882a44610cc2ad5",
         "entry": "CDJ3Kv000.UPD"
       }
     }
