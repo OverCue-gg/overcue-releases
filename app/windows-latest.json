@@ -1,11 +1,11 @@
 {
-  "version": "2.2.82",
-  "notes": "# OverCue Desktop 2.2.82\n\n- Improved Live Stems recovery when a network adapter becomes unavailable or changes.\n- Fixed connection races that could send traffic through the wrong interface or drop replies after reconnecting.\n- Fixed cases where a stalled Live Stems helper could remain running after quitting OverCue and interfere when the app was reopened.\n",
-  "pub_date": "2026-12-02T23:05:55.386695+00:00",
+  "version": "2.2.84",
+  "notes": "- Fixed a normalization error on rekordbox USB drives that also reference music outside the Contents folder.\n",
+  "pub_date": "2026-12-06T19:47:08.409917+00:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwcktlTExxcWxRUXZaZEZXQVhpSGx4aVlTLzQ5bGdNNzNtSFpKTE4ySDJaczVuZnNzMEcwR2VpbVVqbnJCb2UxWWpiSEh1eWJlcS8xK3JFQm1vSGZUSEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUyNzUyCWZpbGU6T3ZlckN1ZSBEZXNrdG9wXzIuMi44Ml94NjQtc2V0dXAuZXhlClRqSy92U2lPajN3UTNDbUpUR3RZY3RvV1NESUY4QUErVDZ3Q09FNjRoVnhKSWhhanM1UUdXUFFlUXJQV3FMNlVpamYwY1owbW9wazZQODFzTTBwY0NRPT0K",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.82/OverCue_2.2.82_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckFWRmtnRVo2SE15bVFjcEdxd3pGRFRmSmQ4S3lIMEhuN2RIeUVrbGI1d09jMlEzRGY1ZXczSXQ4Nitia2ZRZGt5QlY0VEtrTE9aL0VkT0t6YzgxUFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2NDI1CWZpbGU6T3ZlckN1ZSBEZXNrdG9wXzIuMi44NF94NjQtc2V0dXAuZXhlCjJXRHdndk4vKzhFaXJOM0hSUW9QSHFJU2pyb0ZGOEFleUVCVURuOGlhaVRCbU1IeU5EMUJhdlBJSVp6TG93aElsQnNFTDFQVk5zdHZLLzRnSm5oZ0JRPT0K",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.84/OverCue_2.2.84_x64-setup.exe"
     }
   }
 }

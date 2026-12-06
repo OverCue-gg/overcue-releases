@@ -4,19 +4,11 @@
     "sha256": "9bc01aa50373047b3989d42783294960a5677621d47e54d92f2fefaab0816b22",
     "firmware": "2.1.0"
   },
-  "version": "2.2.83",
-  "published": "2026-12-06T19:18:09Z",
+  "version": "2.2.84",
+  "published": "2026-12-06T19:49:51Z",
   "notes": "- Fixed a normalization error on rekordbox USB drives that also reference music outside the Contents folder.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.83",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.84",
   "artifacts": [
-    {
-      "platform": "windows",
-      "label": "Windows installer x64",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.82/OverCue_2.2.82_x64-setup.exe",
-      "sha256": "9545b3a7a0b98bf4628894d98c927a79d585876bd2417edf693a6600cc0cbea8",
-      "version": "2.2.82",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.82"
-    },
     {
       "platform": "macos",
       "label": "macOS Apple silicon",
@@ -32,6 +24,14 @@
       "sha256": "53f8d6705adb0ec8fd36df617cd929e3215cb168bc935c99226144bb60f713e4",
       "version": "2.2.83",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.83"
+    },
+    {
+      "platform": "windows",
+      "label": "Windows installer x64",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.84/OverCue_2.2.84_x64-setup.exe",
+      "sha256": "0fabca516dd1082075848efb7745aed5b8d6addb3e7ceda4dc0cc85cffda50d2",
+      "version": "2.2.84",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.84"
     }
   ]
 }
