@@ -1,15 +1,15 @@
 {
-  "version": "2.2.81",
-  "notes": "# OverCue Desktop 2.2.81\n\n- Improved Live Stems recovery when a network adapter becomes unavailable or changes.\n- Fixed connection races that could send traffic through the wrong interface or drop replies after reconnecting.\n- Fixed cases where a stalled Live Stems helper could remain running after quitting OverCue and interfere when the app was reopened.\n",
-  "pub_date": "2026-12-02T22:47:52.973474+00:00",
+  "version": "2.2.83",
+  "notes": "- Fixed a normalization error on rekordbox USB drives that also reference music outside the Contents folder.\n",
+  "pub_date": "2026-12-06T19:17:38.890902+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwcklvODhuaHkrdURmbmh1bTl3VXVkbElwNHV4MWhhOGxjZVZKOWdENTYrdjU2SUtFdlc3NGFTRSt5bzgvQ0pkM1JMOHZmQUxsVjVLckE2UHAxZDliQ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUxNTE4CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKZlBqTUIxUFdiQTVWVkVoNnZIUXZKZHRMUlNVRDEwRnJsM0VwK2dIUi83MjFQdHJVczJQbnNwKyszeU93MWxROXR3UEhyaUMyZkZSbGNzMEUrcG5yQ1E9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.81/OverCue_2.2.81_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwck5TYmZ6cTQwZytaSTNlUlFZbmR4b3M2eFpKRWNHM3ZCRXc3QVB6MDl2Smxudjdqb0tnWVIza25wNWJLeDJORGhYOGZJWURjS2hWaXpmSndqL2ZNUVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg0NjQ2CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKK3dyUkVLR3htRW4wL0MvcXVGVlB6aUNMV2gwcURjWkxpQWtVR1ZuckpFL0Q3VzZsMHlZaFpDekhTV3VPTFo2ZlFlaHdiemVxYTJ6dnVCaTF0c3ZkQ0E9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.83/OverCue_2.2.83_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwck5MbjVyc2pueDZzYWNHd2pkclJpQWFsNG5UUnZGWDdMM1BoSjJUWUdOWEhNSjI0eHJ6aGxnUGROaW16MEE1L2E1UERJZUZnWmt6WjJIWHNOcUJsendJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUxNjcxCWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKZGFmK3YwTWg3RFhmVmtjT2h3Q25RTkJXWEZtQzRpTUtpQlZtWitSNTUxRks3OUZUU2lIcEJxbXNjUElvNTZsRzBmNGFvOVVLR1FnU2FMS3FzT0JvQXc9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.81/OverCue_2.2.81_x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckJwbnA2RHUwSjh1ZnEwVnlQWHdIbklES0lVY2p0QjRSMkVvbzl0dXBtY3BQTnlKbllLSnFYL1crOEY4U2Z6b0YxbWFLN0RURm9kSnFWaDRWREtOUlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg0NjU3CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKZDh4RncvZ1pKeVdITjBRMWQ0MVRQSElVcVpiejZuNlZvaDN2eU5MREdRQmhGOXRDMSsyeW1nZjJnVHJqcXJuM1hSL2JwTklHNDRHeUJ4SmttK1BxRGc9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.83/OverCue_2.2.83_x86_64.app.tar.gz"
     }
   }
 }
