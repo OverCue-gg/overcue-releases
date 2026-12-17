@@ -1,22 +1,22 @@
 {
-  "version": "fw-v2.1.0",
+  "version": "fw-v2.1.2",
   "channel": "stable",
-  "published": "2026-12-04T20:09:26Z",
+  "published": "2026-12-17T01:30:25Z",
   "minAppVersion": "2.2.0",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/fw-v2.1.0",
-  "notes": "# OverCue firmware 2.1.0\n\n- See which other playlists a track is in. In BROWSE, open INFO on a track and press PLAYLISTS, beside LOAD. Choose a playlist to jump straight to it with the track selected. It works from a playlist, from TRACK and the other track lists, from HISTORY and from TAG LIST, which switches to BROWSE. Browsing another player's USB or SD card over Pro DJ Link needs this update on that player too.\n- Add AUTO ANALYZE STEMS to UTILITY, SYSTEM. When it is on, the player asks for stems once for each loaded track that has none, as one press of ANALYZE STEMS on the STEMS tab would. It is off by default.\n- In PC mode, when DJ software controls the player, the player now shows on Pro DJ Link like one playing a USB track. Lighting and visual software receive its play state, tempo, beats, track title and artist, artwork and waveforms. The OverCue features step aside while PC mode is on.\n- Show an edited hot cue color on every player that has the track loaded, not only on the player that edited it.\n- Fix a held, flashing hot cue pad briefly showing its old color after a color edit.\n- Fix hot cue reordering and color saves failing with \"Could not confirm the save\" on tracks that have rekordbox hot cues beyond H (I to P). Those hot cues are kept unchanged.\n- Move the phase meter through pre-roll, before a track's first beat, for the player's own track and for the master's.\n- Fix the time display blinking when a hot cue was pressed with Smart Cue on.\n- The key column in LOAD PREVIOUS TRACK now follows the Classic or Alphanumeric key notation setting.\n- Keep mixer stem EQ on across track loads and Pro DJ Link reconnections, including after tracks without stems.\n- Fix an inserted exFAT USB drive not showing on some players after the player's software restarted, until the drive was taken out and put back in.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/fw-v2.1.2",
+  "notes": "# OverCue firmware 2.1.2\n\n- In PC mode with Serato DJ Pro, ShowKontrol now shows the track playing on the player: title, artist, artwork, waveform, beat grid and a moving playhead. Before, it showed the player with no track. The waveform fills in as Serato sends it.\n- In PC mode with Serato DJ Pro, the player now sends beats and the beat number over Pro DJ Link. Before, it sent none.\n- When the player is switched to stock mode in the Shortcut menu, PC mode now works exactly as on stock firmware. The Pro DJ Link track display for DJ software is part of OverCue mode only.\n- Fix muting or unmuting a stem with Master Tempo on becoming slow to respond after about 22 seconds of playback, for the rest of the track.\n",
   "artifacts": [
     {
       "product": "CDJ-3000",
       "family": "RK3399 + R8A7796",
       "kind": "install",
       "mode": "persistent",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.0/OverCue-fw-v2.1.0-install.UPD",
-      "sha256": "d1d7e0914d995e3a9c63691ce270a6643f1fafa9b7948184499f255fca9825de",
-      "bytes": 10838031,
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.2/OverCue-fw-v2.1.2-install.UPD",
+      "sha256": "bd26e61a28eeb217139a9eb3d292a67f2e6c9404e66e49190319f2e0323cfcb1",
+      "bytes": 10870799,
       "archive": {
-        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.0/OverCue-fw-v2.1.0-install.zip",
-        "sha256": "034ec6ee05c2342abaec7d9615d8282569727aa7a208c82d4286f46c02c0e51b",
+        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.2/OverCue-fw-v2.1.2-install.zip",
+        "sha256": "598f593275cac074d5d5065fcdecfc82de415e52ae11691a1123cf3f7285e53c",
         "entry": "CDJ3Kv000.UPD"
       }
     },
@@ -25,12 +25,12 @@
       "family": "RK3399 + R8A7796",
       "kind": "uninstall",
       "mode": "persistent",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.0/OverCue-fw-v2.1.0-uninstall.UPD",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.2/OverCue-fw-v2.1.2-uninstall.UPD",
       "sha256": "4d33e38230c9eaa05e9834edb2295a9a4f0abade7a83a55fa8103222f5243258",
       "bytes": 9367567,
       "archive": {
-        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.0/OverCue-fw-v2.1.0-uninstall.zip",
-        "sha256": "7ae106e6e7fad3435b2630a582fd3be9f25d1fed04a574d05882a44610cc2ad5",
+        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.1.2/OverCue-fw-v2.1.2-uninstall.zip",
+        "sha256": "7a8d3e01ffdb34160848d5927540efceceb31176b5b46db21709191c61642c5d",
         "entry": "CDJ3Kv000.UPD"
       }
     }
