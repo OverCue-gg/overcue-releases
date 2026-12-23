@@ -1,15 +1,15 @@
 {
-  "version": "2.2.83",
-  "notes": "- Fixed a normalization error on rekordbox USB drives that also reference music outside the Contents folder.\n",
-  "pub_date": "2026-12-06T19:17:38.890902+00:00",
+  "version": "2.2.85",
+  "notes": "- Added a Volume level setting to Normalize volume, from \u22129 to \u221224 LUFS. The default is still \u221218 LUFS, and OverCue remembers your choice.\n- Run Normalize volume again at another level to move tracks that are already normalized, along with their stems, to the new level.\n- Tracks with high peaks may stay quieter than a loud level, because OverCue never limits or compresses your music.\n",
+  "pub_date": "2026-12-23T23:21:19.487009+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwck5TYmZ6cTQwZytaSTNlUlFZbmR4b3M2eFpKRWNHM3ZCRXc3QVB6MDl2Smxudjdqb0tnWVIza25wNWJLeDJORGhYOGZJWURjS2hWaXpmSndqL2ZNUVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg0NjQ2CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKK3dyUkVLR3htRW4wL0MvcXVGVlB6aUNMV2gwcURjWkxpQWtVR1ZuckpFL0Q3VzZsMHlZaFpDekhTV3VPTFo2ZlFlaHdiemVxYTJ6dnVCaTF0c3ZkQ0E9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.83/OverCue_2.2.83_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwcktlYjEyaUo5YXNKZG5KazJ5MlZLOWNOZjh3bU9uclZXT3NsU0Y3eU43ZVBjMWlMK1FuL014Y2VablNyZUliNkovWEozUHVnczZZLzVmM0lGcG9uN3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY4MDQ1CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKbXhvcXg0ZlBlWkdWZVNWaVh0aUtBQVJ4SUFtUXNsZW00NFlCRGkwekxYd0svQ1E5Wml2VGQrT2RqSFlncHhmSUYvZFdaUTZySGhBRXJUa1lWWEVpRHc9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.85/OverCue_2.2.85_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckJwbnA2RHUwSjh1ZnEwVnlQWHdIbklES0lVY2p0QjRSMkVvbzl0dXBtY3BQTnlKbllLSnFYL1crOEY4U2Z6b0YxbWFLN0RURm9kSnFWaDRWREtOUlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg0NjU3CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKZDh4RncvZ1pKeVdITjBRMWQ0MVRQSElVcVpiejZuNlZvaDN2eU5MREdRQmhGOXRDMSsyeW1nZjJnVHJqcXJuM1hSL2JwTklHNDRHeUJ4SmttK1BxRGc9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.83/OverCue_2.2.83_x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckE1N3htYW9DcjRycnlzU3hEU1VUTEVhcUFOdGRPbWxHZ2EzaUhEd2l1aXhXWkg0eVhlZjl4dWJkbm9YRTlmdm5RcTBiR2QzVUlhbHBvK0U4dVd0TEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY4MDc4CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKVTdyTmRNRzBNM0Y3RUo5eFErd2tuSUVtWm5tTUg3cHlmWE40bllVcVNOeU1CMUF1TXVrU09Jb2ZoYXM5VTAzaGRuclRBY0QvT1QwdVY1d3AyNTduQUE9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.85/OverCue_2.2.85_x86_64.app.tar.gz"
     }
   }
 }

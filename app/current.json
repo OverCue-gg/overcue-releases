@@ -4,27 +4,11 @@
     "sha256": "159ee770a55438484188aa43efee806b290cc0bb22f7129586b4b87555af96b3",
     "firmware": "2.2.0"
   },
-  "version": "2.2.84",
-  "published": "2026-12-06T19:49:51Z",
-  "notes": "- Fixed a normalization error on rekordbox USB drives that also reference music outside the Contents folder.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.84",
+  "version": "2.2.85",
+  "published": "2026-12-23T23:22:10Z",
+  "notes": "- Added a Volume level setting to Normalize volume, from \u22129 to \u221224 LUFS. The default is still \u221218 LUFS, and OverCue remembers your choice.\n- Run Normalize volume again at another level to move tracks that are already normalized, along with their stems, to the new level.\n- Tracks with high peaks may stay quieter than a loud level, because OverCue never limits or compresses your music.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.85",
   "artifacts": [
-    {
-      "platform": "macos",
-      "label": "macOS Apple silicon",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.83/OverCue_2.2.83_aarch64.dmg",
-      "sha256": "6e4c7bf21f189bd7e004c00d6f356927cae767ed7306e58a8756e6f63207d532",
-      "version": "2.2.83",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.83"
-    },
-    {
-      "platform": "macos",
-      "label": "macOS Intel",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.83/OverCue_2.2.83_x86_64.dmg",
-      "sha256": "53f8d6705adb0ec8fd36df617cd929e3215cb168bc935c99226144bb60f713e4",
-      "version": "2.2.83",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.83"
-    },
     {
       "platform": "windows",
       "label": "Windows installer x64",
@@ -32,6 +16,22 @@
       "sha256": "0fabca516dd1082075848efb7745aed5b8d6addb3e7ceda4dc0cc85cffda50d2",
       "version": "2.2.84",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.84"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Apple silicon",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.85/OverCue_2.2.85_aarch64.dmg",
+      "sha256": "1279d458cc5756d6fc6b1bbfbb1e4653474fd428f0fbd00a3865f6a31e1e6e29",
+      "version": "2.2.85",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.85"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Intel",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.85/OverCue_2.2.85_x86_64.dmg",
+      "sha256": "6e9aa8f0f35e17ba63c080085094aa79248c269b01b68b4ea7fc9fe8f3b4ebe5",
+      "version": "2.2.85",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.85"
     }
   ]
 }
