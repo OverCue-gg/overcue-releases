@@ -1,11 +1,11 @@
 {
-  "version": "2.2.84",
-  "notes": "- Fixed a normalization error on rekordbox USB drives that also reference music outside the Contents folder.\n",
-  "pub_date": "2026-12-06T19:47:08.409917+00:00",
+  "version": "2.2.86",
+  "notes": "- Added a Volume level setting to Normalize volume, from \u22129 to \u221224 LUFS. The default is still \u221218 LUFS, and OverCue remembers your choice.\n- Run Normalize volume again at another level to move tracks that are already normalized, along with their stems, to the new level.\n- Tracks with high peaks may stay quieter than a loud level, because OverCue never limits or compresses your music.\n",
+  "pub_date": "2026-12-23T23:30:57.840055+00:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckFWRmtnRVo2SE15bVFjcEdxd3pGRFRmSmQ4S3lIMEhuN2RIeUVrbGI1d09jMlEzRGY1ZXczSXQ4Nitia2ZRZGt5QlY0VEtrTE9aL0VkT0t6YzgxUFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2NDI1CWZpbGU6T3ZlckN1ZSBEZXNrdG9wXzIuMi44NF94NjQtc2V0dXAuZXhlCjJXRHdndk4vKzhFaXJOM0hSUW9QSHFJU2pyb0ZGOEFleUVCVURuOGlhaVRCbU1IeU5EMUJhdlBJSVp6TG93aElsQnNFTDFQVk5zdHZLLzRnSm5oZ0JRPT0K",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.84/OverCue_2.2.84_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckkydndxV0NRTUVWZjNad2sxYzN6aU44SkhMVUJFbllDaXE5Wk9tQ05TQW91QmN4MElVK3N1c0JLaWQ2N0hQcDBHZjdaR01RTFB5dWRwRXcxUTByTFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY4NjU0CWZpbGU6T3ZlckN1ZSBEZXNrdG9wXzIuMi44Nl94NjQtc2V0dXAuZXhlCndOMU5YZ0l4SkNOekZuYkxUc2hLSmFaTS9zYlRLdjdKc2V1Wldwa3lweHpaUmtZN2MzRGVkb21ZaEllL25NbUNSVTg4ek5ZZEdOVmgyeU8wempvUERRPT0K",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.86/OverCue_2.2.86_x64-setup.exe"
     }
   }
 }
