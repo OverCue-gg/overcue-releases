@@ -4,19 +4,11 @@
     "sha256": "7951e9635beded00923a7ef8867e926fc5d56e578c54f570b750ef016b80d4c2",
     "firmware": "2.2.0"
   },
-  "version": "2.2.89",
-  "published": "2026-12-24T20:12:43Z",
+  "version": "2.2.90",
+  "published": "2026-12-24T20:23:56Z",
   "notes": "- **DJM-A9 firmware 1.25:** the DJM-A9 update is now made from the official 1.25 firmware. The DJM-A9 page has the download link. The 1.22 file is no longer accepted.\n- **New MULTI COLOR FX setting on the DJM-A9:** using several Sound Color FX together is now a setting on the mixer. OFF works as it does from the factory, with one effect at a time. With HOLD, hold one effect button, press the others you want, then let go; pressing any active button turns them all off. With TOGGLE, each button turns its own effect on or off, as in the earlier OverCue update. It starts OFF.\n- **Simpler DJM-A9 choices:** choose Stems EQ on its own, or Stems EQ and all other features. The second choice adds MULTI COLOR FX, SKIP 1/3 & 2/3 and POST-FADER SEND. To set them, hold QUANTIZE/UTILITY on the mixer to open UTILITY and go to the last page of MY SETTINGS. Settings saved by an earlier OverCue update are kept.\n- Stems EQ needs prepared stems and the latest OverCue CDJ-3000 firmware.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.89",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.90",
   "artifacts": [
-    {
-      "platform": "windows",
-      "label": "Windows installer x64",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.88/OverCue_2.2.88_x64-setup.exe",
-      "sha256": "e339561f9f29a45a970a36d7af7c97043f341ce4a78d4d458d560e7e400b0466",
-      "version": "2.2.88",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.88"
-    },
     {
       "platform": "macos",
       "label": "macOS Apple silicon",
@@ -32,6 +24,14 @@
       "sha256": "bf793fc281f4af306847e9a3bd52cf50ba44a01b55967bf0c39506b87de8564f",
       "version": "2.2.89",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.89"
+    },
+    {
+      "platform": "windows",
+      "label": "Windows installer x64",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.90/OverCue_2.2.90_x64-setup.exe",
+      "sha256": "88c01f5bfeb613199d0a7eb30f856fa48b90e760e63217249205b5c3d6a336f1",
+      "version": "2.2.90",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.90"
     }
   ]
 }
