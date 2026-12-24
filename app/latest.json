@@ -1,15 +1,15 @@
 {
-  "version": "2.2.85",
-  "notes": "- Added a Volume level setting to Normalize volume, from \u22129 to \u221224 LUFS. The default is still \u221218 LUFS, and OverCue remembers your choice.\n- Run Normalize volume again at another level to move tracks that are already normalized, along with their stems, to the new level.\n- Tracks with high peaks may stay quieter than a loud level, because OverCue never limits or compresses your music.\n",
-  "pub_date": "2026-12-23T23:21:19.487009+00:00",
+  "version": "2.2.87",
+  "notes": "- **DJM-V10 firmware 1.34:** the DJM-V10 update is now made from the official 1.34 firmware. The DJM-V10 page has the download link. The 1.30 file is no longer accepted.\n- **More DJM-V10 features:** choose Stems EQ on its own, or Stems EQ and all other features. The second choice adds Dual Filter (high-pass and low-pass on one filter knob), Multi Beat FX (Beat FX on several channels at once), an isolator mode for the channel EQ, and a Master Filter switch. To set them, hold the mixer's settings icon to open UTILITY and go to pages 12 and 13. Until you change them, the mixer works as it does from the factory.\n- **DJM-V10-LF:** the V10-LF now has its own page under Mixers, with the same choices.\n- Stems EQ needs prepared stems and the latest OverCue CDJ-3000 firmware.\n",
+  "pub_date": "2026-12-24T17:07:12.986757+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwcktlYjEyaUo5YXNKZG5KazJ5MlZLOWNOZjh3bU9uclZXT3NsU0Y3eU43ZVBjMWlMK1FuL014Y2VablNyZUliNkovWEozUHVnczZZLzVmM0lGcG9uN3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY4MDQ1CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKbXhvcXg0ZlBlWkdWZVNWaVh0aUtBQVJ4SUFtUXNsZW00NFlCRGkwekxYd0svQ1E5Wml2VGQrT2RqSFlncHhmSUYvZFdaUTZySGhBRXJUa1lWWEVpRHc9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.85/OverCue_2.2.85_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckE4MkI3TmtTZjNMdTBta1VkRXBzcnJla1huVGlzYzY1QTRXdFVmRmJzc0FnaEJDUElyZEJxM2dhaytuSXJ0b2tVK2JLQzVaYk5kWmlCSFhYUHhZdndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTMyMDI2CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKS3N6ZldNUGMwVWZQU1E5ZFRkM0dZc09tR3pEWmVZSVJYOGljVkM1bkFhYzc0c2RncXhHQXJ5U0FzNEZ1Z20xYlJjL3ZaNWFFenVCNllSdWwzblNjQ1E9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.87/OverCue_2.2.87_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckE1N3htYW9DcjRycnlzU3hEU1VUTEVhcUFOdGRPbWxHZ2EzaUhEd2l1aXhXWkg0eVhlZjl4dWJkbm9YRTlmdm5RcTBiR2QzVUlhbHBvK0U4dVd0TEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY4MDc4CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKVTdyTmRNRzBNM0Y3RUo5eFErd2tuSUVtWm5tTUg3cHlmWE40bllVcVNOeU1CMUF1TXVrU09Jb2ZoYXM5VTAzaGRuclRBY0QvT1QwdVY1d3AyNTduQUE9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.85/OverCue_2.2.85_x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckpJWGc1VUJXQ0g2SFY4aDN3YmtNTnk4a05LK0ZjdHBXZVBKMkVGYnVGbXVCdHgrZ1BZc0NicGxGejV0RjJaNFpON0toZEJHZEtvMkw2VGxrN2pXRncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTMyMDMxCWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKQS8weVRpVnV4emNjMVBoUEVpbnBHeTVtTm9VRThtWElYVjluekltRTA5bzVBcHRjZjBDYXlqaHFhVEtwdUFFMy85NVFkckoycS8xeHlrV1ZGQUJPREE9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.87/OverCue_2.2.87_x86_64.app.tar.gz"
     }
   }
 }

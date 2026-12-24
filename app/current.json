@@ -4,27 +4,11 @@
     "sha256": "159ee770a55438484188aa43efee806b290cc0bb22f7129586b4b87555af96b3",
     "firmware": "2.2.0"
   },
-  "version": "2.2.86",
-  "published": "2026-12-23T23:34:25Z",
-  "notes": "- Added a Volume level setting to Normalize volume, from \u22129 to \u221224 LUFS. The default is still \u221218 LUFS, and OverCue remembers your choice.\n- Run Normalize volume again at another level to move tracks that are already normalized, along with their stems, to the new level.\n- Tracks with high peaks may stay quieter than a loud level, because OverCue never limits or compresses your music.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.86",
+  "version": "2.2.87",
+  "published": "2026-12-24T17:08:02Z",
+  "notes": "- **DJM-V10 firmware 1.34:** the DJM-V10 update is now made from the official 1.34 firmware. The DJM-V10 page has the download link. The 1.30 file is no longer accepted.\n- **More DJM-V10 features:** choose Stems EQ on its own, or Stems EQ and all other features. The second choice adds Dual Filter (high-pass and low-pass on one filter knob), Multi Beat FX (Beat FX on several channels at once), an isolator mode for the channel EQ, and a Master Filter switch. To set them, hold the mixer's settings icon to open UTILITY and go to pages 12 and 13. Until you change them, the mixer works as it does from the factory.\n- **DJM-V10-LF:** the V10-LF now has its own page under Mixers, with the same choices.\n- Stems EQ needs prepared stems and the latest OverCue CDJ-3000 firmware.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.87",
   "artifacts": [
-    {
-      "platform": "macos",
-      "label": "macOS Apple silicon",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.85/OverCue_2.2.85_aarch64.dmg",
-      "sha256": "1279d458cc5756d6fc6b1bbfbb1e4653474fd428f0fbd00a3865f6a31e1e6e29",
-      "version": "2.2.85",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.85"
-    },
-    {
-      "platform": "macos",
-      "label": "macOS Intel",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.85/OverCue_2.2.85_x86_64.dmg",
-      "sha256": "6e9aa8f0f35e17ba63c080085094aa79248c269b01b68b4ea7fc9fe8f3b4ebe5",
-      "version": "2.2.85",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.85"
-    },
     {
       "platform": "windows",
       "label": "Windows installer x64",
@@ -32,6 +16,22 @@
       "sha256": "d60ffbf3d871ee51c5ffe65338f4ad7741d106a8487c5f6de74a68de1a8957dc",
       "version": "2.2.86",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.86"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Apple silicon",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.87/OverCue_2.2.87_aarch64.dmg",
+      "sha256": "d7171b7b5b4a880c1d3360c3e6d1da7111d563e16bda9488274162b1e1d98d29",
+      "version": "2.2.87",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.87"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Intel",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.87/OverCue_2.2.87_x86_64.dmg",
+      "sha256": "5e6cceb96fd9febf8f7eca83c2219a015739b43d2159c4fffe5c2b11c4e07a29",
+      "version": "2.2.87",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.87"
     }
   ]
 }
