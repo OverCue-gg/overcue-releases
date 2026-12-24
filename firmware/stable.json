@@ -1,22 +1,22 @@
 {
-  "version": "fw-v2.2.0",
+  "version": "fw-v2.2.1",
   "channel": "stable",
-  "published": "2026-12-23T22:57:09Z",
+  "published": "2026-12-24T21:17:58Z",
   "minAppVersion": "2.2.0",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/fw-v2.2.0",
-  "notes": "# OverCue firmware 2.2.0\n\n- Add stem effects for switching a stem off. The STEMS tab has a new FX button beside EQ. Choose VINYL BREAK and the stem slows to a stop, or ECHO and it repeats in time with the track while it fades out, at 1/8, 1/4, 1/2, 3/4 or 1 beat. The other stems keep playing. NO FX, the default, cuts the stem as before.\n- Add STEM FX to UTILITY, SYSTEM. ON - TOGGLE ONLY, the default, plays the effect when a stem is switched off with its button. ON - TOG. + VOLUME also plays it when a stem is turned down to zero, on the screen or with a Stems EQ mixer. OFF removes the FX button and brings back the previous STEMS tab.\n- See which playlists a track is in from more places. PLAYLISTS is now also in INFO on the SEARCH screen, and in the INFO screen you open from the playback screen for the loaded track. Choose a playlist to jump to it in BROWSE with the track selected.\n- Hold TEMPO RESET to move the tempo fader without changing the tempo, for example to get back some fader travel. Let go and the fader carries on from its new position. A tap works as before. This needs Tempo Pickup set to Off.\n- Press BACK to close the hot cue color editor without saving. The editor also no longer opens when no track is loaded.\n- Keep edited hot cue colors on the waveform while the pads still hold hot cues from another track.\n- Move a player from an offline network address to an internet-connected one without a restart. When a player starts before the router is ready, it gives itself an address with no internet (169.254.x.x), and players on the router's network can't see it. It now switches to the router's internet-connected address by itself when it sees another player on that network. You can also switch it yourself: tap the globe on the SOURCE screen and press CONNECT. If the player is already connected to the internet, the globe says so.\n- Treat the lowest 5% of a Stems EQ knob as silence, so a stem stays off when a worn knob does not quite reach zero.\n- Fix a short dropout at the start of a brake, or of a start during one, when VINYL SPEED ADJ. is turned up and stems are on.\n- In PC mode with Serato DJ Pro, Beat Link Trigger now gets the same waveform for a track every time, so it can recognize the track in a show. The first 60 seconds are in full detail and the rest is drawn from the overview. Hot cue colors now show correctly there too.\n- Speed up installation.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/fw-v2.2.1",
+  "notes": "# OverCue firmware 2.2.1\n\n- Fix a player that starts before the router is ready ending up with no internet, even though it has the router's address. The globe on the SOURCE screen kept its caution flag and streaming services such as Beatport were missing from SOURCE. The player now waits about 10 seconds before it switches from its offline address.\n- Pressing CONNECT on the SOURCE globe now also restores the internet connection when the player already has the router's address. Before, it did nothing.\n",
   "artifacts": [
     {
       "product": "CDJ-3000",
       "family": "RK3399 + R8A7796",
       "kind": "install",
       "mode": "persistent",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.0/OverCue-fw-v2.2.0-install.UPD",
-      "sha256": "25444fb3979b2e1127cbea7fbc0bd973bd8d700f58464f84716203ef24ad9565",
-      "bytes": 11051023,
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.1/OverCue-fw-v2.2.1-install.UPD",
+      "sha256": "661e804cf54d1ef00cd29cbee453a2ff3bc9f78566bae365eff97fd7d27beb69",
+      "bytes": 11059215,
       "archive": {
-        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.0/OverCue-fw-v2.2.0-install.zip",
-        "sha256": "273259c4c31d0d28bffc9cc4041e5d563730ffa5e668867bafcded034f99db2f",
+        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.1/OverCue-fw-v2.2.1-install.zip",
+        "sha256": "82dc2a6c0bffd8a84c77ffd5b77c8448c2cfde3799d6902eeea6d1030ea16bda",
         "entry": "CDJ3Kv000.UPD"
       }
     },
@@ -25,12 +25,12 @@
       "family": "RK3399 + R8A7796",
       "kind": "uninstall",
       "mode": "persistent",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.0/OverCue-fw-v2.2.0-uninstall.UPD",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.1/OverCue-fw-v2.2.1-uninstall.UPD",
       "sha256": "4d33e38230c9eaa05e9834edb2295a9a4f0abade7a83a55fa8103222f5243258",
       "bytes": 9367567,
       "archive": {
-        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.0/OverCue-fw-v2.2.0-uninstall.zip",
-        "sha256": "93fdc872d4778d1dd415f0aa56cc7e8c8a5a682e0298a375d081040b1f1ebe17",
+        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.1/OverCue-fw-v2.2.1-uninstall.zip",
+        "sha256": "52d21596fd4a07684faf14e27b0f2e48b5219cf1f6239a0bc89ce0eee21041db",
         "entry": "CDJ3Kv000.UPD"
       }
     }
