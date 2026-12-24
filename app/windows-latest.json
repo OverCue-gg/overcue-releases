@@ -1,11 +1,11 @@
 {
-  "version": "2.2.86",
-  "notes": "- Added a Volume level setting to Normalize volume, from \u22129 to \u221224 LUFS. The default is still \u221218 LUFS, and OverCue remembers your choice.\n- Run Normalize volume again at another level to move tracks that are already normalized, along with their stems, to the new level.\n- Tracks with high peaks may stay quieter than a loud level, because OverCue never limits or compresses your music.\n",
-  "pub_date": "2026-12-23T23:30:57.840055+00:00",
+  "version": "2.2.88",
+  "notes": "- **DJM-V10 firmware 1.34:** the DJM-V10 update is now made from the official 1.34 firmware. The DJM-V10 page has the download link. The 1.30 file is no longer accepted.\n- **More DJM-V10 features:** choose Stems EQ on its own, or Stems EQ and all other features. The second choice adds Dual Filter (high-pass and low-pass on one filter knob), Multi Beat FX (Beat FX on several channels at once), an isolator mode for the channel EQ, and a Master Filter switch. To set them, hold the mixer's settings icon to open UTILITY and go to pages 12 and 13. Until you change them, the mixer works as it does from the factory.\n- **DJM-V10-LF:** the V10-LF now has its own page under Mixers, with the same choices.\n- Stems EQ needs prepared stems and the latest OverCue CDJ-3000 firmware.\n",
+  "pub_date": "2026-12-24T17:17:20.675229+00:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckkydndxV0NRTUVWZjNad2sxYzN6aU44SkhMVUJFbllDaXE5Wk9tQ05TQW91QmN4MElVK3N1c0JLaWQ2N0hQcDBHZjdaR01RTFB5dWRwRXcxUTByTFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY4NjU0CWZpbGU6T3ZlckN1ZSBEZXNrdG9wXzIuMi44Nl94NjQtc2V0dXAuZXhlCndOMU5YZ0l4SkNOekZuYkxUc2hLSmFaTS9zYlRLdjdKc2V1Wldwa3lweHpaUmtZN2MzRGVkb21ZaEllL25NbUNSVTg4ek5ZZEdOVmgyeU8wempvUERRPT0K",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.86/OverCue_2.2.86_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckIxWDF4ajF0bTBDTElvK0VZTGEyM01KdFIzS3A1UE9VYjZNdm1abTZGUXIxakwzckNNOG9uVUI0MUtHSzhVZ1RMaGVNTnZ4UlNkaU9xY05lcHhhMVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTMyNjM3CWZpbGU6T3ZlckN1ZSBEZXNrdG9wXzIuMi44OF94NjQtc2V0dXAuZXhlCnB1UXlhK1hzRlZGQU9qQUNIOEJyZnBwREFkU0JnMDlkT01BU3oxa0c5VnYrZGpXczdJcklVWWdsVDlTTzNaUjd6YU8xcEhMTVhYcHpuZFg0eDRQL0NBPT0K",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.88/OverCue_2.2.88_x64-setup.exe"
     }
   }
 }

@@ -4,19 +4,11 @@
     "sha256": "159ee770a55438484188aa43efee806b290cc0bb22f7129586b4b87555af96b3",
     "firmware": "2.2.0"
   },
-  "version": "2.2.87",
-  "published": "2026-12-24T17:08:02Z",
+  "version": "2.2.88",
+  "published": "2026-12-24T17:20:21Z",
   "notes": "- **DJM-V10 firmware 1.34:** the DJM-V10 update is now made from the official 1.34 firmware. The DJM-V10 page has the download link. The 1.30 file is no longer accepted.\n- **More DJM-V10 features:** choose Stems EQ on its own, or Stems EQ and all other features. The second choice adds Dual Filter (high-pass and low-pass on one filter knob), Multi Beat FX (Beat FX on several channels at once), an isolator mode for the channel EQ, and a Master Filter switch. To set them, hold the mixer's settings icon to open UTILITY and go to pages 12 and 13. Until you change them, the mixer works as it does from the factory.\n- **DJM-V10-LF:** the V10-LF now has its own page under Mixers, with the same choices.\n- Stems EQ needs prepared stems and the latest OverCue CDJ-3000 firmware.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.87",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.88",
   "artifacts": [
-    {
-      "platform": "windows",
-      "label": "Windows installer x64",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.86/OverCue_2.2.86_x64-setup.exe",
-      "sha256": "d60ffbf3d871ee51c5ffe65338f4ad7741d106a8487c5f6de74a68de1a8957dc",
-      "version": "2.2.86",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.86"
-    },
     {
       "platform": "macos",
       "label": "macOS Apple silicon",
@@ -32,6 +24,14 @@
       "sha256": "5e6cceb96fd9febf8f7eca83c2219a015739b43d2159c4fffe5c2b11c4e07a29",
       "version": "2.2.87",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.87"
+    },
+    {
+      "platform": "windows",
+      "label": "Windows installer x64",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.88/OverCue_2.2.88_x64-setup.exe",
+      "sha256": "e339561f9f29a45a970a36d7af7c97043f341ce4a78d4d458d560e7e400b0466",
+      "version": "2.2.88",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.88"
     }
   ]
 }
