@@ -1,15 +1,15 @@
 {
-  "version": "2.2.89",
-  "notes": "- **DJM-A9 firmware 1.25:** the DJM-A9 update is now made from the official 1.25 firmware. The DJM-A9 page has the download link. The 1.22 file is no longer accepted.\n- **New MULTI COLOR FX setting on the DJM-A9:** using several Sound Color FX together is now a setting on the mixer. OFF works as it does from the factory, with one effect at a time. With HOLD, hold one effect button, press the others you want, then let go; pressing any active button turns them all off. With TOGGLE, each button turns its own effect on or off, as in the earlier OverCue update. It starts OFF.\n- **Simpler DJM-A9 choices:** choose Stems EQ on its own, or Stems EQ and all other features. The second choice adds MULTI COLOR FX, SKIP 1/3 & 2/3 and POST-FADER SEND. To set them, hold QUANTIZE/UTILITY on the mixer to open UTILITY and go to the last page of MY SETTINGS. Settings saved by an earlier OverCue update are kept.\n- Stems EQ needs prepared stems and the latest OverCue CDJ-3000 firmware.\n",
-  "pub_date": "2026-12-24T20:11:56.918089+00:00",
+  "version": "2.2.91",
+  "notes": "- **Live Stems networking on Mac** \u2014 Fixed an issue where players could get stuck on \u201cRequesting\u201d even though OverCue Desktop could see them. When a network port has multiple IP addresses on the same subnet, Live Stems now uses the address macOS selects for that network.\n",
+  "pub_date": "2026-12-25T13:26:26.877067+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckRqSlg1YndKZkoxU2xNQS9ENE5PeWRtOTVnbzc4OWg4cjNJMG1sY2Zkc243c040aXBnbmtJVVJrUGtyTjlkMnc3MkU5RnNQbmxueHVQRHI5Mi9hcEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQzMDk4CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKQ3RsM05nMlJsd3JRSG8vTG9KbGxpc1VXM0VMRkt2bG9SZE1RVElFVS9VbkpNSldQZTZ0NFp5UVB1WFVBVmlDaFNPOVpCSyt6U2xhM2NHRlVlUlZQQVE9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.89/OverCue_2.2.89_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckRnZXdtTUQ3Vjk0ckVXdEJmbWswVzd5NE1WS2FJbnovdUhRU3Q0UUs4NUhIeFBUT2NzMXJueUlPY1dmN2dVTWJERVRDMUxxQVV0LzBQTXZJbnZ4U3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA1MTcwCWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKSW1aMm8rL0tjdktna2FPTUJIQXF6aG9VTVh3eDV5Z04vTEhrOWJYUDJGdXpDT1U1NDVodWc0M2lkOUYyZFBLTk55N1VvVjJJdWJKQkZPUDhoUFd6Qmc9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.91/OverCue_2.2.91_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckVJQlYzODJYWU5PSHlxZCs3OVRSTEhCWDlYWWJ1TVpMMVJZdmNPemRGU0UrMGNyeTAvbXBxa2t1eTZtT1dBbk0xVUlxdU1xN0ZOZGJCMHlYUlppc1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQzMTE1CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKUTEvL1FtRjdsR1VEZEswbDU2bS9iNVUrUktqRzZ3c1ozQXRzMTd6OGYxREhIcWJlUEg1ZnhNdGk5L2lNaDRTUGlNSmJWMVZyNTRYVW1pbWhlWWZ5QWc9PQo=",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.89/OverCue_2.2.89_x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckthaWtEa09adktNUUJocmZwYkFnaDFua0xSRFdJbUdXc3gvaUtrZVV0TjRmRE0yR254VjJCb0xkUW00OVQ4bmhqdXZ2MWg4TmNUamlicUFoM2RhNGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA1MTg1CWZpbGU6T3ZlckN1ZSBEZXNrdG9wLmFwcC50YXIuZ3oKQmVzSzQvcHhXRGtmeTB3elhhUCtkUk0xWkdTeVd1STArdGd4RjZIdkVQQXJldXNad085bWcvVlJ5VDF6VXpRUzIxbWp5S29EMTZVK0IvVXQxeG5MQWc9PQo=",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.91/OverCue_2.2.91_x86_64.app.tar.gz"
     }
   }
 }
