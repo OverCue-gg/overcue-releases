@@ -1,11 +1,11 @@
 {
-  "version": "2.2.90",
-  "notes": "- **DJM-A9 firmware 1.25:** the DJM-A9 update is now made from the official 1.25 firmware. The DJM-A9 page has the download link. The 1.22 file is no longer accepted.\n- **New MULTI COLOR FX setting on the DJM-A9:** using several Sound Color FX together is now a setting on the mixer. OFF works as it does from the factory, with one effect at a time. With HOLD, hold one effect button, press the others you want, then let go; pressing any active button turns them all off. With TOGGLE, each button turns its own effect on or off, as in the earlier OverCue update. It starts OFF.\n- **Simpler DJM-A9 choices:** choose Stems EQ on its own, or Stems EQ and all other features. The second choice adds MULTI COLOR FX, SKIP 1/3 & 2/3 and POST-FADER SEND. To set them, hold QUANTIZE/UTILITY on the mixer to open UTILITY and go to the last page of MY SETTINGS. Settings saved by an earlier OverCue update are kept.\n- Stems EQ needs prepared stems and the latest OverCue CDJ-3000 firmware.\n",
-  "pub_date": "2026-12-24T20:21:04.507019+00:00",
+  "version": "2.2.93",
+  "notes": "- **OverCue manual:** the manual link in the sidebar and on the Firmware page is now called \u201cOverCue manual\u201d, because the manual covers the DJM-V10 and DJM-A9 as well as the CDJ-3000. It still opens the latest edition on overcue.gg.\n",
+  "pub_date": "2026-12-27T18:22:29.837203+00:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwcks3WTZGLzQzVTlLeGZkSmNvVjYrQ2tGY2dGSk1OUHd3ck54ckUyb0g3bmJtYklWaHVTVUh1UXpxclE2dUR2eUc1OXV3WUpjc1pLSVJCNTVLeGUvZEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQzNjYxCWZpbGU6T3ZlckN1ZSBEZXNrdG9wXzIuMi45MF94NjQtc2V0dXAuZXhlCjgxaTlrVjZMUVpmbHhnS3NxSWE5czF3WjYra21HMDdEcWZmTnNGS0g1dEpvcStJZE1KR2lRRCtWdWtrcUphMmNXbUFCWElya1lUNHhqMk54amJOT0NRPT0K",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.90/OverCue_2.2.90_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckNwc280c3pGK3U0WkxBTjVsMUtUeVRWSGlsUGhkZU50M1grbWorSnhjZ00yN0RpQmQ4NGZIMndvQ3BKb1htcUUrU1k2VWNTMHZCR25TekswSTBueFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk1NzQ2CWZpbGU6T3ZlckN1ZSBEZXNrdG9wXzIuMi45M194NjQtc2V0dXAuZXhlCkhNTzNqajFFMkNCTktnU3VpMlBuTThraGI5eUpvZUtiNEhoUW1nWVdFMm1wdDlyTjE5eVB5bTYyeVlwZ1RCRjI2eWJDT1lVYWltWGVmdUUxZ2ZLRkFBPT0K",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.93/OverCue_2.2.93_x64-setup.exe"
     }
   }
 }

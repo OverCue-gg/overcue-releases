@@ -4,19 +4,11 @@
     "sha256": "4de9ada95b0e668b731c83a7ee10891bddc06f520676008b6363e247f6edce45",
     "firmware": "2.2.2"
   },
-  "version": "2.2.92",
-  "published": "2026-12-27T18:13:54Z",
+  "version": "2.2.93",
+  "published": "2026-12-27T18:25:47Z",
   "notes": "- **OverCue manual:** the manual link in the sidebar and on the Firmware page is now called \u201cOverCue manual\u201d, because the manual covers the DJM-V10 and DJM-A9 as well as the CDJ-3000. It still opens the latest edition on overcue.gg.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.92",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.93",
   "artifacts": [
-    {
-      "platform": "windows",
-      "label": "Windows installer x64",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.90/OverCue_2.2.90_x64-setup.exe",
-      "sha256": "88c01f5bfeb613199d0a7eb30f856fa48b90e760e63217249205b5c3d6a336f1",
-      "version": "2.2.90",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.90"
-    },
     {
       "platform": "macos",
       "label": "macOS Apple silicon",
@@ -32,6 +24,14 @@
       "sha256": "d88983c9043dda00e30a0ab371cd921babf738c5f4388532c07efa81a19e6ce9",
       "version": "2.2.92",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.92"
+    },
+    {
+      "platform": "windows",
+      "label": "Windows installer x64",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.93/OverCue_2.2.93_x64-setup.exe",
+      "sha256": "62c38c61748e37aec9983211610e4342e4e1c57d0bea6c79899e21c6b1d87746",
+      "version": "2.2.93",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.93"
     }
   ]
 }
