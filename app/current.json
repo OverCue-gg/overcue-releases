@@ -4,10 +4,10 @@
     "sha256": "4de9ada95b0e668b731c83a7ee10891bddc06f520676008b6363e247f6edce45",
     "firmware": "2.2.2"
   },
-  "version": "2.2.91",
-  "published": "2026-12-25T13:27:39Z",
-  "notes": "- **Live Stems networking on Mac** \u2014 Fixed an issue where players could get stuck on \u201cRequesting\u201d even though OverCue Desktop could see them. When a network port has multiple IP addresses on the same subnet, Live Stems now uses the address macOS selects for that network.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.91",
+  "version": "2.2.92",
+  "published": "2026-12-27T18:13:54Z",
+  "notes": "- **OverCue manual:** the manual link in the sidebar and on the Firmware page is now called \u201cOverCue manual\u201d, because the manual covers the DJM-V10 and DJM-A9 as well as the CDJ-3000. It still opens the latest edition on overcue.gg.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.92",
   "artifacts": [
     {
       "platform": "windows",
@@ -20,18 +20,18 @@
     {
       "platform": "macos",
       "label": "macOS Apple silicon",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.91/OverCue_2.2.91_aarch64.dmg",
-      "sha256": "531f51e0bbdc707da2299a96fb90869399ab78070de0208ec52791f85fc7b4d1",
-      "version": "2.2.91",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.91"
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.92/OverCue_2.2.92_aarch64.dmg",
+      "sha256": "c09e48ff447104df0eb64fc27bd6ecf2338b12ac61f5c257cd041940424c9251",
+      "version": "2.2.92",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.92"
     },
     {
       "platform": "macos",
       "label": "macOS Intel",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.91/OverCue_2.2.91_x86_64.dmg",
-      "sha256": "6e34abaf79c03f76bf865f35f676ba7158942690b353854ea39f776394075101",
-      "version": "2.2.91",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.91"
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.92/OverCue_2.2.92_x86_64.dmg",
+      "sha256": "d88983c9043dda00e30a0ab371cd921babf738c5f4388532c07efa81a19e6ce9",
+      "version": "2.2.92",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.92"
     }
   ]
 }
