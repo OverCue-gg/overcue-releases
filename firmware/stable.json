@@ -1,22 +1,22 @@
 {
-  "version": "fw-v2.2.1",
+  "version": "fw-v2.2.2",
   "channel": "stable",
-  "published": "2026-12-24T21:17:58Z",
+  "published": "2026-12-27T18:14:09Z",
   "minAppVersion": "2.2.0",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/fw-v2.2.1",
-  "notes": "# OverCue firmware 2.2.1\n\n- Fix a player that starts before the router is ready ending up with no internet, even though it has the router's address. The globe on the SOURCE screen kept its caution flag and streaming services such as Beatport were missing from SOURCE. The player now waits about 10 seconds before it switches from its offline address.\n- Pressing CONNECT on the SOURCE globe now also restores the internet connection when the player already has the router's address. Before, it did nothing.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/fw-v2.2.2",
+  "notes": "# OverCue firmware 2.2.2\n\n- Fix a player's USB or SD card missing from other linked players after the player moves from its offline address (169.254.x.x) to the router's address. UTILITY now also shows the new address instead of the old one.\n- Fix Stems EQ not working with a DJM-V10 after the same address change.\n- Fix AUTO ANALYZE STEMS doing nothing for tracks on another player's USB or SD card when that card had no stems yet, whether loaded from BROWSE or SEARCH.\n- A player that is playing with no other players around now waits until it stops before it changes its address.\n",
   "artifacts": [
     {
       "product": "CDJ-3000",
       "family": "RK3399 + R8A7796",
       "kind": "install",
       "mode": "persistent",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.1/OverCue-fw-v2.2.1-install.UPD",
-      "sha256": "661e804cf54d1ef00cd29cbee453a2ff3bc9f78566bae365eff97fd7d27beb69",
-      "bytes": 11059215,
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.2/OverCue-fw-v2.2.2-install.UPD",
+      "sha256": "51c72fc427aaa5ef70ce8363ec313bf890092cae56b03c18309c866c173fcea9",
+      "bytes": 11051023,
       "archive": {
-        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.1/OverCue-fw-v2.2.1-install.zip",
-        "sha256": "82dc2a6c0bffd8a84c77ffd5b77c8448c2cfde3799d6902eeea6d1030ea16bda",
+        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.2/OverCue-fw-v2.2.2-install.zip",
+        "sha256": "d49df8e09546377b398841733237cd1f901663751d36cd3eb0e5eca7c790b86c",
         "entry": "CDJ3Kv000.UPD"
       }
     },
@@ -25,12 +25,12 @@
       "family": "RK3399 + R8A7796",
       "kind": "uninstall",
       "mode": "persistent",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.1/OverCue-fw-v2.2.1-uninstall.UPD",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.2/OverCue-fw-v2.2.2-uninstall.UPD",
       "sha256": "4d33e38230c9eaa05e9834edb2295a9a4f0abade7a83a55fa8103222f5243258",
       "bytes": 9367567,
       "archive": {
-        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.1/OverCue-fw-v2.2.1-uninstall.zip",
-        "sha256": "52d21596fd4a07684faf14e27b0f2e48b5219cf1f6239a0bc89ce0eee21041db",
+        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.2/OverCue-fw-v2.2.2-uninstall.zip",
+        "sha256": "f689907aac8e0ce617b87cd7585a0d5e02a4db6d5ae7ef0445675ea6d2348094",
         "entry": "CDJ3Kv000.UPD"
       }
     }
