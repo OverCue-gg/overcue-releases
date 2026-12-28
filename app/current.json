@@ -4,19 +4,11 @@
     "sha256": "4de9ada95b0e668b731c83a7ee10891bddc06f520676008b6363e247f6edce45",
     "firmware": "2.2.2"
   },
-  "version": "2.2.94",
-  "published": "2026-12-28T20:48:24Z",
+  "version": "2.2.95",
+  "published": "2026-12-28T21:00:04Z",
   "notes": "- **DJM-A9 MULTI COLOR FX:** when this setting is OFF, the mixer now runs its own original Sound Color FX code.\n- **DJM-A9 and DJM-V10:** removed diagnostic code that earlier OverCue mixer updates still contained.\n- These changes reach a mixer only when you make its update again in OverCue and install the new file. That applies to a DJM-A9 with Stems EQ and all other features, and to any DJM-V10 or DJM-V10-LF with an OverCue update. A DJM-A9 with Stems EQ only does not need a new file.\n- If Stems EQ is unavailable after you update a DJM-V10, restart the linked players.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.94",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.95",
   "artifacts": [
-    {
-      "platform": "windows",
-      "label": "Windows installer x64",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.93/OverCue_2.2.93_x64-setup.exe",
-      "sha256": "62c38c61748e37aec9983211610e4342e4e1c57d0bea6c79899e21c6b1d87746",
-      "version": "2.2.93",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.93"
-    },
     {
       "platform": "macos",
       "label": "macOS Apple silicon",
@@ -32,6 +24,14 @@
       "sha256": "a0a142551b1531d146fb37bdbc9ed96b62f7217ce03904ac16573be7701aefa2",
       "version": "2.2.94",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.94"
+    },
+    {
+      "platform": "windows",
+      "label": "Windows installer x64",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.95/OverCue_2.2.95_x64-setup.exe",
+      "sha256": "64ac7a82267df6136066aa85f2118b92655f43a8f5be45010b810872cf381fd4",
+      "version": "2.2.95",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.95"
     }
   ]
 }

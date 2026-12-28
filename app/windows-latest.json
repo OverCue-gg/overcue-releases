@@ -1,11 +1,11 @@
 {
-  "version": "2.2.93",
-  "notes": "- **OverCue manual:** the manual link in the sidebar and on the Firmware page is now called \u201cOverCue manual\u201d, because the manual covers the DJM-V10 and DJM-A9 as well as the CDJ-3000. It still opens the latest edition on overcue.gg.\n",
-  "pub_date": "2026-12-27T18:22:29.837203+00:00",
+  "version": "2.2.95",
+  "notes": "- **DJM-A9 MULTI COLOR FX:** when this setting is OFF, the mixer now runs its own original Sound Color FX code.\n- **DJM-A9 and DJM-V10:** removed diagnostic code that earlier OverCue mixer updates still contained.\n- These changes reach a mixer only when you make its update again in OverCue and install the new file. That applies to a DJM-A9 with Stems EQ and all other features, and to any DJM-V10 or DJM-V10-LF with an OverCue update. A DJM-A9 with Stems EQ only does not need a new file.\n- If Stems EQ is unavailable after you update a DJM-V10, restart the linked players.\n",
+  "pub_date": "2026-12-28T20:57:04.830921+00:00",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwckNwc280c3pGK3U0WkxBTjVsMUtUeVRWSGlsUGhkZU50M1grbWorSnhjZ00yN0RpQmQ4NGZIMndvQ3BKb1htcUUrU1k2VWNTMHZCR25TekswSTBueFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk1NzQ2CWZpbGU6T3ZlckN1ZSBEZXNrdG9wXzIuMi45M194NjQtc2V0dXAuZXhlCkhNTzNqajFFMkNCTktnU3VpMlBuTThraGI5eUpvZUtiNEhoUW1nWVdFMm1wdDlyTjE5eVB5bTYyeVlwZ1RCRjI2eWJDT1lVYWltWGVmdUUxZ2ZLRkFBPT0K",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.93/OverCue_2.2.93_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdRSlgzRUcwck5OSkYvOVNoMDBXL1d1L3YyYmVoTU9tL3FvUUJUbURMOGs5azFudFA2amJiSXhaNHRvYWhGRWdiZ0c3Z3lFZjhYYnpmQjB4VGxaa3RFbmNOY2lRUFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkxNDIxCWZpbGU6T3ZlckN1ZSBEZXNrdG9wXzIuMi45NV94NjQtc2V0dXAuZXhlCks5Ni9aeWtjeTFGcUU4N1BXRUJTWEpVd1I4QU5xczkzdmc4TkdYWExwMVhrSjQwckZLVUYwbXo1L3Z2RzR6VlNCOWhqbTdnT3oxa0p2dStuUUw2WENnPT0K",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.95/OverCue_2.2.95_x64-setup.exe"
     }
   }
 }
