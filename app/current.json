@@ -4,27 +4,11 @@
     "sha256": "4de9ada95b0e668b731c83a7ee10891bddc06f520676008b6363e247f6edce45",
     "firmware": "2.2.2"
   },
-  "version": "2.2.95",
-  "published": "2026-12-28T21:00:04Z",
-  "notes": "- **DJM-A9 MULTI COLOR FX:** when this setting is OFF, the mixer now runs its own original Sound Color FX code.\n- **DJM-A9 and DJM-V10:** removed diagnostic code that earlier OverCue mixer updates still contained.\n- These changes reach a mixer only when you make its update again in OverCue and install the new file. That applies to a DJM-A9 with Stems EQ and all other features, and to any DJM-V10 or DJM-V10-LF with an OverCue update. A DJM-A9 with Stems EQ only does not need a new file.\n- If Stems EQ is unavailable after you update a DJM-V10, restart the linked players.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.95",
+  "version": "2.2.96",
+  "published": "2026-12-29T12:03:42Z",
+  "notes": "- **Several send effects at once on the DJM-V10:** the new MULTI SEND FX setting lets you use up to four send effects (SHORT DELAY, LONG DELAY, DUB ECHO and REVERB) together, sharing SIZE/FEEDBACK, TIME and TONE. OFF works as it does from the factory, with one effect at a time. With HOLD, hold one effect button, press the others you want, then let go; pressing any active button turns them all off. With TOGGLE, each button turns its own effect on or off.\n- **Noise on the DJM-V10:** the new EXT 2 setting can turn the EXT 2 button into a noise effect. Turn MASTER MIX on; its LEVEL sets the overall volume and SEND sets each channel's. TONE sweeps from low to high and is silent at both ends. SIZE/FEEDBACK makes the noise sharper, and TIME sets how long it fades after you turn it off. While EXT 2 is set to NOISE, nothing is sent to the EXT 2 jacks.\n- Both settings are on page 14 of UTILITY, which you open by holding the mixer's settings icon. Until you change them, the send effects and EXT 2 work as they do from the factory.\n- To get them, make your DJM-V10 or DJM-V10-LF update again in OverCue from the official 1.34 firmware, choose Stems EQ and all other features, and install the new file. Stems EQ on its own has not changed.\n- If Stems EQ is unavailable after you update the mixer, restart the linked players.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.96",
   "artifacts": [
-    {
-      "platform": "macos",
-      "label": "macOS Apple silicon",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.94/OverCue_2.2.94_aarch64.dmg",
-      "sha256": "7e40971f9bf8cc21b4e933b46628a26f73e4d57cc7848afa40e60264166811b6",
-      "version": "2.2.94",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.94"
-    },
-    {
-      "platform": "macos",
-      "label": "macOS Intel",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.94/OverCue_2.2.94_x86_64.dmg",
-      "sha256": "a0a142551b1531d146fb37bdbc9ed96b62f7217ce03904ac16573be7701aefa2",
-      "version": "2.2.94",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.94"
-    },
     {
       "platform": "windows",
       "label": "Windows installer x64",
@@ -32,6 +16,22 @@
       "sha256": "64ac7a82267df6136066aa85f2118b92655f43a8f5be45010b810872cf381fd4",
       "version": "2.2.95",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.95"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Apple silicon",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.96/OverCue_2.2.96_aarch64.dmg",
+      "sha256": "04efcee2380a5d552da3556166fef1442196bf7cade964b9ee9ec38eb6ba829e",
+      "version": "2.2.96",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.96"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS Intel",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.96/OverCue_2.2.96_x86_64.dmg",
+      "sha256": "169ed3b6ec0d6173999cef7f0f384c4411e2334ebbcf18dd5831d08a30b08f08",
+      "version": "2.2.96",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.96"
     }
   ]
 }
