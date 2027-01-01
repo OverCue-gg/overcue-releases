@@ -4,19 +4,11 @@
     "sha256": "eae49f19631fabc1fdb09b9e4cbf65e0747828e9f0e288044725b1bdcfaaeff8",
     "firmware": "2.3.0"
   },
-  "version": "2.2.98",
-  "published": "2027-01-01T20:11:24Z",
+  "version": "2.2.99",
+  "published": "2027-01-01T20:22:02Z",
   "notes": "- **Update your players first:** before preparing stems with this version, or saving them to a USB from Live Stems, update every player, including linked players, to OverCue firmware 2.3.0. Players on firmware 2.2.2 or earlier play those tracks without stems. OverCue reminds you once.\n- **Stems take less space:** newly prepared stems no longer store a second copy of the full track. The player plays your original track instead. Stems you already prepared keep working, and a USB can hold old and new stems together.\n- **Free space on USBs you already prepared:** Remove unused files now also deletes that extra copy from existing stems. It runs only when you press it and asks you to confirm that every player has firmware 2.3.0. Your original tracks are never touched.\n- **Regenerating frees space:** when you regenerate a track, OverCue now removes the stems it replaces instead of leaving them on the USB.\n- **Normalize volume no longer locks a USB when one file fails:** if a track's file or the stems index cannot be replaced, OverCue puts that track and its stems back as they were, reports that one track, and carries on with the rest. A USB that was left stuck by such a failure recovers the next time you use it.\n- **Windows:** a track or its rekordbox analysis files marked read-only on the USB are now reported before any work starts, with how to clear it, instead of failing partway through Normalize volume.\n- **MP3 comments:** some MP3s were refused by Normalize volume because of how their comment tag was written. They now work.\n- **Clearer message when stem separation stops:** if the separation helper ends without an error message, OverCue now says how it ended. On computers with less memory it also suggests the Fast model under Settings > Separation model.\n",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.98",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.99",
   "artifacts": [
-    {
-      "platform": "windows",
-      "label": "Windows installer x64",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.97/OverCue_2.2.97_x64-setup.exe",
-      "sha256": "48f7fddd563523ea6ee5b1855a18fe1b22ea94845b3ca661f86232b885541a81",
-      "version": "2.2.97",
-      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.97"
-    },
     {
       "platform": "macos",
       "label": "macOS Apple silicon",
@@ -32,6 +24,14 @@
       "sha256": "dad9774aadab36654503600ec4502f2f4efee7e5cbf3953ba2f66758b9608229",
       "version": "2.2.98",
       "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.98"
+    },
+    {
+      "platform": "windows",
+      "label": "Windows installer x64",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/v2.2.99/OverCue_2.2.99_x64-setup.exe",
+      "sha256": "6c4fd2231eb4600e18fff5017f5ee876f25a13d7e9cbeb95ecfced821837f08b",
+      "version": "2.2.99",
+      "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/v2.2.99"
     }
   ]
 }
