@@ -1,8 +1,8 @@
 {
   "manual": {
-    "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/manual-cdj3000-2.2.2-r2/OverCue-CDJ-3000-DJM-V10-DJM-A9-Manual.pdf",
-    "sha256": "fb91ee6d8a1c2292789b67040278bafd1e9fb808406af105efeb40e88589feaa",
-    "firmware": "2.2.2"
+    "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/manual-cdj3000-2.3.0/OverCue-CDJ-3000-DJM-V10-DJM-A9-Manual.pdf",
+    "sha256": "eae49f19631fabc1fdb09b9e4cbf65e0747828e9f0e288044725b1bdcfaaeff8",
+    "firmware": "2.3.0"
   },
   "version": "2.2.97",
   "published": "2026-12-29T12:13:39Z",
