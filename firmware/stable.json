@@ -1,22 +1,22 @@
 {
-  "version": "fw-v2.2.2",
+  "version": "fw-v2.3.0",
   "channel": "stable",
-  "published": "2026-12-27T18:14:09Z",
+  "published": "2027-01-01T18:17:24Z",
   "minAppVersion": "2.2.0",
-  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/fw-v2.2.2",
-  "notes": "# OverCue firmware 2.2.2\n\n- Fix a player's USB or SD card missing from other linked players after the player moves from its offline address (169.254.x.x) to the router's address. UTILITY now also shows the new address instead of the old one.\n- Fix Stems EQ not working with a DJM-V10 after the same address change.\n- Fix AUTO ANALYZE STEMS doing nothing for tracks on another player's USB or SD card when that card had no stems yet, whether loaded from BROWSE or SEARCH.\n- A player that is playing with no other players around now waits until it stops before it changes its address.\n",
+  "notesUrl": "https://github.com/OverCue-gg/overcue-releases/releases/tag/fw-v2.3.0",
+  "notes": "# OverCue firmware 2.3.0\n\n- If the player crashes, OverCue now comes back by itself. If it crashes again within 10 minutes, the player runs stock until you switch it off and on, and then OverCue returns. You no longer have to reinstall after a crash. Some players restart fully when this happens, others only restart their software.\n- After a crash, the player saves a crash log you can send to us. Leave your USB stick or SD card in, and about a minute after OverCue is back, look for the OverCue Logs folder on it. If you were playing from a stick or card in another player, the log goes there, as long as that player also runs 2.3.0. Nothing else on it is changed. The log lists recent activity on the player, which can include track names.\n- Fix a problem after a crash that could affect files on a linked player's USB stick or SD card.\n- Fix USB sticks and SD cards showing NO DEVICE when the player goes to stock after a crash.\n- Fix Hot Cues with Gate and Quantize on: letting go of the pad now stops the track even when the jump is still waiting for the beat.\n- Fix a possible loss of the rekordbox library when power is cut right after reordering a playlist on the player. This affects USB sticks and SD cards that hold both the older and the newer rekordbox library.\n- Fix a jump from PLAYLISTS going through long after you left the screen. It now expires after 5 seconds.\n- Fix stems on some players not always being ready on a loaded, paused track after the first stem change since power-on.\n- Stems use less of the player's memory. The player no longer loads the extra copy of the full mix that is stored with the stems, because it plays the original track instead. USBs you have already prepared work as they are.\n- Fix a player taking up to 90 seconds to restart when it is told to restart while it is still starting.\n",
   "artifacts": [
     {
       "product": "CDJ-3000",
       "family": "RK3399 + R8A7796",
       "kind": "install",
       "mode": "persistent",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.2/OverCue-fw-v2.2.2-install.UPD",
-      "sha256": "51c72fc427aaa5ef70ce8363ec313bf890092cae56b03c18309c866c173fcea9",
-      "bytes": 11051023,
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.3.0/OverCue-fw-v2.3.0-install.UPD",
+      "sha256": "ff3cff6ef48e429ff6a8fd9880bc0b7f0fa8659093271c1fcafa69d6f96a3f56",
+      "bytes": 11005967,
       "archive": {
-        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.2/OverCue-fw-v2.2.2-install.zip",
-        "sha256": "d49df8e09546377b398841733237cd1f901663751d36cd3eb0e5eca7c790b86c",
+        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.3.0/OverCue-fw-v2.3.0-install.zip",
+        "sha256": "21ad58b4c0e3ec3c9c7f9b904d2198209c9ee869e8ff2bbd43357a35a0d9f102",
         "entry": "CDJ3Kv000.UPD"
       }
     },
@@ -25,12 +25,12 @@
       "family": "RK3399 + R8A7796",
       "kind": "uninstall",
       "mode": "persistent",
-      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.2/OverCue-fw-v2.2.2-uninstall.UPD",
+      "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.3.0/OverCue-fw-v2.3.0-uninstall.UPD",
       "sha256": "4d33e38230c9eaa05e9834edb2295a9a4f0abade7a83a55fa8103222f5243258",
       "bytes": 9367567,
       "archive": {
-        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.2.2/OverCue-fw-v2.2.2-uninstall.zip",
-        "sha256": "f689907aac8e0ce617b87cd7585a0d5e02a4db6d5ae7ef0445675ea6d2348094",
+        "url": "https://github.com/OverCue-gg/overcue-releases/releases/download/fw-v2.3.0/OverCue-fw-v2.3.0-uninstall.zip",
+        "sha256": "d4b82ec338a64f8dac3f9272a51822a96c94c78daf123079f2a2acf416b43601",
         "entry": "CDJ3Kv000.UPD"
       }
     }
